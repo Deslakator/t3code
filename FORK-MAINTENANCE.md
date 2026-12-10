@@ -71,7 +71,7 @@ git merge --abort
 ## Проверки перед публикацией
 
 Сначала перечитайте актуальные `AGENTS.md`, `README.md`, `CONTRIBUTING.md` и
-`docs/operations/development.md`: команды и требования upstream могут измениться.
+`docs/operations/00_development.md`: команды и требования upstream могут измениться.
 Vite+ (`vp`) устанавливается способом из README и предоставляет Node,
 указанный в `package.json`. Не запускайте повторную установку параллельно
 работающему setup из `.t3/setup-running`.
@@ -89,7 +89,7 @@ git log --oneline origin/my-product..HEAD
 их только по прямой просьбе, как требует `AGENTS.md`.
 
 Перед выпуском артефакта проверьте сборку нужной платформы по runbook
-`docs/operations/development.md` и процедуру выпуска в `docs/operations/release.md`.
+`docs/operations/00_development.md` и процедуру выпуска в `docs/operations/03_release.md`.
 После push проверьте результаты доступных GitHub Actions; локальные проверки
 не заменяют CI. Не публикуйте релиз при неразрешённых ошибках.
 
