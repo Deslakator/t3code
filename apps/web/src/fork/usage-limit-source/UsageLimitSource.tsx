@@ -21,9 +21,7 @@ export function UsageLimitSource({
       className="hidden min-w-0 px-2 text-2xs break-words text-muted-foreground @2xl/pool:block"
       style={{ gridColumn: column, gridRow: 2 }}
     >
-      {account.environments.length > 0
-        ? gt`Signed in: ${{ source }}`
-        : gt`Via: ${{ source }}`}
+      {account.environments.length > 0 ? gt`Signed in: ${{ source }}` : gt`Via: ${{ source }}`}
     </span>
   );
 }
