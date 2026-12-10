@@ -22,8 +22,8 @@ export function UsageLimitSource({
       style={{ gridColumn: column, gridRow: 2 }}
     >
       {account.environments.length > 0
-        ? gt("Signed in: {source}", { source })
-        : gt("Via: {source}", { source })}
+        ? gt`Signed in: ${{ source }}`
+        : gt`Via: ${{ source }}`}
     </span>
   );
 }
